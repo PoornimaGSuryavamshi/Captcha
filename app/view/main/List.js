@@ -69,8 +69,31 @@ Ext.define('Captcha.view.main.List', {
             xtype: 'captcha',
             type: 'math'
             // type: 'alphanumeric'
-        },{
+        }, {
             xtype: 'captchacontainer',
             type: 'alphanumeric',
-        }]
+        },
+        {
+            xtype: 'combobox',
+            fieldLabel: 'Choose',
+            store: {
+                fields: ['value'],
+                data: [
+                    { value: 'Apple' },
+                    { value: 'Apricot' },
+                    { value: 'Banana' },
+                    { value: 'Blueberry' },
+                    { value: 'Cherry' }
+                ]
+            },
+            displayField: 'value',
+            valueField: 'value',
+            queryMode: 'local',     // local filtering
+            editable: true,         // allow typing
+            typeAhead: true,        // suggest matches
+            minChars: 1,            // start filtering after 1 char
+            forceSelection: false,  // true = only from list, false = allow custom text
+            anyMatch: true          // substring matching
+        }
+    ]
 });
