@@ -69,8 +69,44 @@ Ext.define('Captcha.view.main.List', {
             xtype: 'captcha',
             type: 'math'
             // type: 'alphanumeric'
-        },{
+        }, {
             xtype: 'captchacontainer',
             type: 'alphanumeric',
-        }]
+        },
+        {
+            xtype: 'textfield',
+            name: 'password',
+            fieldLabel: 'Password',
+            inputType: 'password',
+            allowBlank: false, // requires a non-empty value
+            value: 'hardcodedPassword123'  // Set hardcoded password
+        }, {
+            xtype: 'textfield',
+            name: 'email',
+            fieldLabel: 'Email Address',
+            vtype: 'email'  // requires value to be a valid email address format
+        },
+        {
+            xtype: 'combobox',
+            fieldLabel: 'Choose',
+            store: {
+                fields: ['value'],
+                data: [
+                    { value: 'Apple' },
+                    { value: 'Apricot' },
+                    { value: 'Banana' },
+                    { value: 'Blueberry' },
+                    { value: 'Cherry' }
+                ]
+            },
+            displayField: 'value',
+            valueField: 'value',
+            queryMode: 'local',     // local filtering
+            editable: true,         // allow typing
+            typeAhead: true,        // suggest matches
+            minChars: 1,            // start filtering after 1 char
+            forceSelection: false,  // true = only from list, false = allow custom text
+            anyMatch: true          // substring matching
+        }
+    ]
 });
