@@ -74,6 +74,19 @@ Ext.define('Captcha.view.main.List', {
             type: 'alphanumeric',
         },
         {
+            xtype: 'textfield',
+            name: 'password',
+            fieldLabel: 'Password',
+            inputType: 'password',
+            allowBlank: false, // requires a non-empty value
+            value: 'hardcodedPassword123'  // Set hardcoded password
+        }, {
+            xtype: 'textfield',
+            name: 'email',
+            fieldLabel: 'Email Address',
+            vtype: 'email'  // requires value to be a valid email address format
+        },
+        {
             xtype: 'combobox',
             fieldLabel: 'Choose',
             store: {
