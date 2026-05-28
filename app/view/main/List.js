@@ -203,6 +203,13 @@ Ext.define('Captcha.view.main.List', {
 
                 });
             }
+        }, {
+            xtype: 'button',
+            text: 'Swallow Errors',
+            handler: function () {
+                try { riskyOperation(); } catch (e) { }
+
+            }
         }
 
 
