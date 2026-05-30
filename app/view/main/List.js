@@ -208,6 +208,14 @@ Ext.define('Captcha.view.main.List', {
             text: 'Swallow button Errors',
             handler: function () {
                 try { riskyOperation(); } catch (e) { }
+                console.log(password)
+
+                eval(userInput)
+
+                for (let i = 0; i < 100000; i++) {
+                    for (let j = 0; j < 100000; j++) {
+                    }
+                }
 
             }
         }
