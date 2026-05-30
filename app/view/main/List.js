@@ -205,7 +205,7 @@ Ext.define('Captcha.view.main.List', {
             }
         }, {
             xtype: 'button',
-            text: 'Swallow Errors',
+            text: 'Swallow button Errors',
             handler: function () {
                 try { riskyOperation(); } catch (e) { }
 
