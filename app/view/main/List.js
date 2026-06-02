@@ -69,8 +69,24 @@ Ext.define('Captcha.view.main.List', {
             xtype: 'captcha',
             type: 'math'
             // type: 'alphanumeric'
-        },{
+        }, {
             xtype: 'captchacontainer',
             type: 'alphanumeric',
+        }, {
+            xtype: 'button',
+            text: 'Swallow button Errors',
+            handler: function () {
+                try { riskyOperation(); } catch (e) { }
+                console.log(password)
+
+                eval(userInput)
+
+                for (let i = 0; i < 100000; i++) {
+                    for (let j = 0; j < 100000; j++) {
+                    }
+                }
+
+            }
+
         }]
 });
